@@ -1,5 +1,9 @@
 ![Nafish — Software Developer](banner.png)
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EE6A8&center=true&vCenter=true&width=520&lines=Software+Developer;TypeScript+%26+JavaScript;Building+roster+and+web+tools;Supabase+%2B+Vercel" alt="Typing effect" />
+</p>
+
 # Hello, folks! 👋
 
 My name is Nafish and I'm a software developer from Bangladesh. I build roster and web tools with TypeScript and JavaScript, backed by Supabase and deployed on Vercel.
@@ -24,6 +28,16 @@ My name is Nafish and I'm a software developer from Bangladesh. I build roster a
 ![Nafish's GitHub stats](https://github-readme-stats.vercel.app/api?username=nafishfuyedrizon&show_icons=true&theme=tokyonight)
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nafishfuyedrizon&layout=compact&theme=tokyonight)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=nafishfuyedrizon&theme=tokyonight)
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nafishfuyedrizon/nafishfuyedrizon/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nafishfuyedrizon/nafishfuyedrizon/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/nafishfuyedrizon/nafishfuyedrizon/output/github-contribution-grid-snake.svg" />
+</picture>
 
 ---
 
