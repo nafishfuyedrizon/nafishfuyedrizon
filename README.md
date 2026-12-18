@@ -42,3 +42,9 @@ My name is Nafish and I'm a software developer from Bangladesh. I build roster a
 ---
 
 Thanks for stopping by. The best way to reach me is right here on GitHub.
+## 🔗 Featured Link
+
+**[Velora Mail — Free Temporary Email Address](https://veloramail.dpdns.org)**
+
+👉 https://veloramail.dpdns.org — get a free temporary email address and keep your real inbox private from spam.
+
